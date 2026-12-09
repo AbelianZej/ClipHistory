@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+._*
+
+# 构建产物
+ClipHistory.app/
+build/
+*.app/
+*.o
+*.dSYM/
+
+# Windows 版 Rust 构建产物
+windows/target/
